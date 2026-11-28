@@ -4,11 +4,13 @@ Public downloads for JABKOmmander, a native dual-pane macOS file manager. Source
 
 [Open the releases page](https://github.com/maverick01-vibecode/JABKOmmander-Releases/releases) to find published versions.
 
-The current release is **0.1.26 (build 27)** for **Apple Silicon Macs running macOS 11 or later**. Download the app ZIP under Assets, unzip it, and move JABKOmmander.app to Applications. Intel Macs are not supported by this build.
+The current release is **0.1.27 (build 28)** for **Apple Silicon Macs running macOS 11 or later**. Download the app ZIP under Assets, unzip it, and move JABKOmmander.app to Applications. Intel Macs are not supported by this build.
 
 The app uses a local signing certificate and is not Apple-notarized, so macOS may require explicit approval on first launch.
 
-In JABKOmmander, **Check for Updates…** opens that page in your browser. Download and replace the app manually; there is no automatic installation.
+**Version 0.1.27 adds in-app updates.** Choose **Check for Updates… → Download and Install → Install and Relaunch**. The app checks daily while running; use **Automatically Check for Updates** in its menu to turn this off. Downloading and restarting require your confirmation. Updates are verified against the existing signing certificate, and the previous app is kept for recovery.
+
+**Users of 0.1.26 or earlier must install 0.1.27 manually once.** Later releases can be installed inside JABKOmmander, without visiting GitHub. The containing folder must be writable by your account; if necessary, install into Applications inside your home folder. The updater does not require administrator privileges or disable macOS security protections. macOS opening and privacy approvals may still appear because the app is not notarized.
 
 ### If macOS blocks JABKOmmander
 
